@@ -1,0 +1,103 @@
+.sidebar {
+  min-height: 100vh;
+  width: 70px;                 /* DEFAULT WIDTH */
+  background-color: #f0f4f9;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 15px;
+  transition: width 0.3s ease;
+  overflow: hidden;
+  box-sizing: border-box;      /* IMPORTANT */
+}
+
+/* OPEN */
+.sidebar.open {
+  width: 200px;
+}
+
+/* CLOSED */
+.sidebar.closed {
+  width: 70px;
+}
+
+/* IMAGES */
+.sidebar img {
+  width: 22px;
+  cursor: pointer;
+}
+
+/* MENU */
+.sidebar .menu {
+  margin-bottom: 30px;
+}
+
+/* NEW CHAT */
+.sidebar .new-chat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.sidebar .new-chat:hover {
+  background: #e2e6eb;
+}
+
+/* RECENT */
+.sidebar .recent {
+  margin-top: 30px;
+  flex-direction: column;
+  animation:fadeIn 1.5s
+}
+
+.sidebar .recent-title {
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.sidebar .recent-entry {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.sidebar .recent-entry:hover {
+  background: #e2e6eb;
+}
+
+/* BOTTOM */
+.sidebar .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar .bottom-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.sidebar .bottom-item:hover {
+  background: #e2e6eb;
+}
+
+.sidebar p {
+  white-space: nowrap;
+}
+
+@media(max-width:600px){
+  .sidebar{
+    display:none;
+  }
+}

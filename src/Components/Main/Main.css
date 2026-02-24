@@ -1,0 +1,286 @@
+/* ---------------- THEME COLORS ---------------- */
+
+/* LIGHT */
+:root{
+  --bg:#ffffff;
+  --text:#585858;
+  --card:#f0f4f9;
+  --card-hover:#e3e9f1;
+  --input:#f0f4f9;
+  --info:#8a8a8a;
+}
+
+/* DARK */
+.dark{
+  --bg:#131314;
+  --text:#e3e3e3;
+  --card:#1e1f20;
+  --card-hover:#2a2b2c;
+  --input:#1e1f20;
+  --info:#9aa0a6;
+}
+
+/* GLOBAL SMOOTH TRANSITION */
+*{
+  transition: all .25s ease;
+}
+
+/* ---------------- MAIN ---------------- */
+
+.main{
+  min-height:100vh;
+  background:var(--bg);
+  color:var(--text);
+  flex:1;
+  padding-bottom: 15vh;
+  position: relative;
+}
+
+/* ---------------- NAVBAR ---------------- */
+
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 30px;
+  font-size:22px;
+}
+
+.nav img{
+  width:40px;
+  border-radius:50%;
+}
+
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.theme-btn{
+  padding:6px 14px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+  background:var(--card);
+  color:var(--text);
+}
+
+/* ---------------- CENTER LAYOUT ---------------- */
+
+.main-container{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;        
+  justify-content:flex-start;
+  padding-top:60px;
+  padding-bottom:140px;
+  text-align:center;
+}
+
+/* ---------------- GREETING ---------------- */
+
+.greet{
+  margin-bottom:30px;
+  font-size:56px;
+  font-weight:500;
+  color:#c4c7c5;
+}
+
+.greet span{
+  background:linear-gradient(90deg,#4b90ff,#ff5546);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* ---------------- CARDS ---------------- */
+
+.cards{
+  width:100%;
+  max-width:900px;
+
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+
+  justify-content:center;
+  align-items:center;
+
+  margin-top:30px;
+}
+
+/* ---------------- CARD ---------------- */
+
+.card{
+  position:relative;
+
+  width:200px;
+  height:190px;
+  padding:18px;
+
+  background:var(--card);
+  border-radius:14px;
+  position: relative;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+
+  cursor:pointer;
+
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  background:var(--card-hover);
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card p{
+  font-size:16px;
+  text-align:left;
+  line-height:1.4;
+}
+
+/* CARD ICON */
+.card img{
+  width:34px;
+  padding:6px;
+
+  position:absolute;
+  bottom:14px;
+  right:14px;
+
+  background:white;
+  border-radius:50%;
+}
+
+/* ---------------- RESULT AREA ---------------- */
+
+.result{
+  max-width:900px;
+  width:100%;
+  text-align:left;
+}
+
+.result-title{
+  display:flex;
+  gap:15px;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.result-title img{
+  width:35px;
+  border-radius:50%;
+}
+
+.result-data{
+  display:flex;
+  gap:15px;
+}
+
+.result-data img{
+  width:35px;
+  height:35px;
+}
+
+/* ---------------- INPUT AREA ---------------- */
+
+.main-bottom{
+  position:fixed;
+  bottom:0;
+  width:80%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:8px 15px;
+  min-height: auto;
+  background:var(--bg);
+}
+
+.search-box{
+  width:100%;
+  max-width:900px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:var(--input);
+  padding:6px 10px;
+  border-radius:50px;
+  height:38px;
+}
+
+.search-box input{
+  flex:1;
+  border:none;
+  outline:none;
+  background:transparent;
+  font-size:18px;
+  color:var(--text);
+}
+
+.actions{
+  display:flex;
+  gap:12px;
+}
+
+.actions img{
+  width:24px;
+  cursor:pointer;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+.bottom-info{
+  margin-top:10px;
+  font-size:12px;
+  color:var(--info);
+  text-align:center;
+}
+
+.loader{
+  width:100px;
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+.loader hr{
+  border-radius: 4px;
+  width:100px;
+  border: none;
+  background-color: #f6f7f8;
+  background: linear-gradient(to right ,#9ed7ff,#ffffff,#9ed7ff);
+height:20px;
+animation: loader 3s infinite linear;
+}
+@keyframes loader {
+ 0%{
+background-position:-800px 0px;
+ }
+ 100%{
+  background-position: 800px 0px;
+ } 
+}
+.result-data p{
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+@media(max-width:600px){
+  .main-bottom input{
+    flex:none;
+    width:150px;
+  }
+  .main-bottom img{
+    width:20px;
+  }
+  .search-box {
+    padding:5px 10px;
+  }
+  .search-box div{
+    gap:5px;
+  }
+}
